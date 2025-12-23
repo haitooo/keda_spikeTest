@@ -48,18 +48,13 @@ spec:
           selectPolicy: Max
           policies:
             - type: Percent
-              value: 1000
-              periodSeconds: 5
-            - type: Pods
-              value: 85
-              periodSeconds: 5
+              value: 100
+              periodSeconds: 15
+
         scaleDown:
-          stabilizationWindowSeconds: 120
+          stabilizationWindowSeconds: 30
           selectPolicy: Max
           policies:
             - type: Percent
-              value: 1000
-              periodSeconds: 60
-            - type: Pods
-              value: 85
-              periodSeconds: 60
+              value: 100
+              periodSeconds: 30

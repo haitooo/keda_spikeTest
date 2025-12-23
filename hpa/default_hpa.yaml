@@ -30,19 +30,13 @@ spec:
         selectPolicy: Max
         policies:
           - type: Percent
-            value: 1000
-            periodSeconds: 15
-          - type: Pods
-            value: 85
+            value: 100
             periodSeconds: 15
 
       scaleDown:
-        stabilizationWindowSeconds: 120
+        stabilizationWindowSeconds: 30
         selectPolicy: Max
         policies:
           - type: Percent
             value: 100
-            periodSeconds: 30
-          - type: Pods
-            value: 85
             periodSeconds: 30
